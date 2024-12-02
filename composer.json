@@ -24,7 +24,7 @@
         "livewire/livewire": "^3.4.6",
         "php-ffmpeg/php-ffmpeg": "^1.0",
         "ralphjsmit/laravel-helpers": "^1.8.1",
-        "ralphjsmit/packages": "^1.4",
+        "ralphjsmit/packages": "dev-main",
         "spatie/laravel-collection-macros": "^7.10",
         "spatie/laravel-medialibrary": "^9.0|^10.0.3|^11.0",
         "spatie/laravel-package-tools": "^1.11.0",
@@ -83,8 +83,8 @@
     "prefer-stable": true,
     "repositories": [
         {
-            "type": "composer",
-            "url": "https://satis.ralphjsmit.com"
+            "type": "vcs",
+            "url": "https://github.com/Lead-2-Performance/filament-packages-plugin"
         }
     ]
 }
