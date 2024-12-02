@@ -24,7 +24,7 @@
         "livewire/livewire": "^3.4.6",
         "php-ffmpeg/php-ffmpeg": "^1.0",
         "ralphjsmit/laravel-helpers": "^1.8.1",
-        "ralphjsmit/packages": "dev-main",
+        "ralphjsmit/packages": "^1.4",
         "spatie/laravel-collection-macros": "^7.10",
         "spatie/laravel-medialibrary": "^9.0|^10.0.3|^11.0",
         "spatie/laravel-package-tools": "^1.11.0",
