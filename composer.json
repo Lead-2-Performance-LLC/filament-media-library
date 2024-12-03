@@ -6,7 +6,7 @@
         "laravel",
         "laravel-filament-cms"
     ],
-    "homepage": "https://github.com/ralphjsmit/laravel-filament-media-library",
+    "homepage": "https://github.com/Lead-2-Performance/filament-media-library",
     "license": "MIT",
     "authors": [
         {
@@ -82,6 +82,10 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/Lead-2-Performance/filament-media-library"
+        },
         {
             "type": "vcs",
             "url": "https://github.com/Lead-2-Performance/filament-packages-plugin"
